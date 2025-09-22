@@ -1,38 +1,150 @@
-.App {
-  text-align: center;
-}
+.Sidebar{
+  background-color: #222323;
+  padding: 1rem;
+  height: 100vh;
+  box-sizing: border-box;
+  
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+}
+.navbar{
+  background-color: #97a6d0;
+  color: rgb(113, 163, 185);
+  padding: 1rem 2rem;
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  
+  .nav-bullet{
+    list-style: none;
+    display: flex;
+    gap: 4.5rem;
+    padding-left: "20px";
+  }
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.nav-li {
+  list-style: none;
+  display: flex;
+  gap: 4.5rem;
+  padding-left: "20px";
+}
+
+
+aside {
+  width: 20%;
+  padding: 1rem;
+  border-right: 1px solid #ddd;
+  padding-top: "2opx";;
+}
+
+
+main {
+  flex: 1;
+  padding: 1rem 2rem;
+}
+
+
+.flex {
+  display: flex;
+}
+.banner{
+  background-color: #97a6d0;
+  color: rgb(113, 163, 185);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+
+}
+
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+}
+
+
+.Product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  width: "20px";
+  height: "20px";
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 1rem; 
+  max-width: "328px"; 
+  margin: 0 auto; 
+  padding: 1rem 0;
+}
+
+
+.product-card {
+  background-color: #1e3a8a;
   color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.2s;
 }
 
-.App-link {
-  color: #61dafb;
+.product-card img {
+  width: "328px";
+  height: "408px"; 
+  top:"539.27px";
+  left:"405.5px";
+  bottom:"20px";
+}
+.product-card hot {
+  background-color: #ff5722; /* bright orange for "HOT" products */
+  color: rgb(146, 8, 8);
+  padding: 0.2rem 0.5rem;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.product-card:hover {
+  transform: scale(1.05);
 }
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  margin: 1rem 0;
+}
+
+/* Footer */
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 2rem;
+  background-color: #98bdde;
+  color: white;
+  gap: 2rem;
+  padding-right:"50%";
+  padding-left:"50%";
+}
+
